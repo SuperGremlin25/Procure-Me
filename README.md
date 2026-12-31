@@ -56,13 +56,13 @@ Then open http://localhost:8501 in your browser.
 
 ## Supported Formats
 
-The app is optimized for the "HAMMON OSP_UG_TAK" format which includes:
+The app is optimized for the "MARKET_BUILDTYPE_COMPANY" format which includes:
 - Material Description
 - Part Number
 - BOM Quantity
 - BOM Unit
 - Quote Quantity
-- Tak Cost Per Unit
+- COMOANY Cost Per Unit
 
 It also supports generic Excel formats with automatic column detection.
 
